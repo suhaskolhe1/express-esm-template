@@ -1,0 +1,38 @@
+{
+  "name": "create-express-esm",
+  "version": "1.0.0",
+  "description": "Scaffold a production-ready Express.js ESM project with MongoDB, CORS, and dotenv pre-configured",
+  "type": "module",
+  "bin": {
+    "create-express-esm": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "keywords": [
+    "express",
+    "esm",
+    "scaffold",
+    "template",
+    "boilerplate",
+    "mongodb",
+    "mongoose",
+    "nodejs",
+    "create",
+    "starter"
+  ],
+  "author": "Suhas Kolhe",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/suhaskolhe1/express-esm-template.git"
+  },
+  "homepage": "https://github.com/suhaskolhe1/express-esm-template#readme",
+  "bugs": {
+    "url": "https://github.com/suhaskolhe1/express-esm-template/issues"
+  }
+}
